@@ -2,6 +2,8 @@
 
 [English](README.en.md) · [ポインター実験室](https://natooo-studio.github.io/windows-pointer-maker/) · [スキルをダウンロード（ZIP）](https://github.com/natooo-studio/windows-pointer-maker/raw/refs/heads/main/windows-pointer-maker.zip)
 
+![Windows Pointer Maker：校正者ちゃんの12種類のポインター作例](docs/pointer-maker-readme.webp)
+
 好きなキャラクター画像1枚から、Windows標準のカスタムマウスポインター（カーソル）を作るChatGPT／Codex用スキルです。常駐アプリを必要とせず、Windowsのマウス設定から適用できるファイルを生成します。macOSの標準設定への適用には対応しません。
 
 ## できること
@@ -70,7 +72,7 @@ python windows-pointer-maker/scripts/build_cursors.py demo-assets/config.json de
 `demo-output/preview.html` をブラウザで開くと、12種類のサンプルを試せます。デモの図形はコードで生成したオリジナル素材です。公開用試用ページは初期状態ではすべてWindows／ブラウザ側の標準ポインターを表示し、実際の生成物を含むHTMLは作成した役割だけ差し替えます。上部の「ポインターを読み込む」で、表のWindowsの日本語表示名をファイル名にした .cur / .ani（旧英語ID名も対応） を一括読み込みできます（例：通常選択.cur、ビジーです.ani）。一覧の「読み込む」からの個別指定も可能です（対応するBMP・PNG入りCURとCURフレームを含むANI、外部送信なし）。
 
 ## 素材とプライバシー
-このリポジトリには個人のキャラクター画像、PC設定、認証情報を含めません。生成したポインターを公開・再配布する場合は、参照画像やキャラクターに必要な権利を確認してください。
+このリポジトリに掲載しているキャラクター画像は、公開許可を得た作例の合成画像1枚のみです。非公開の参照イラスト・元画像、PC設定、認証情報は含めません。生成したポインターを公開・再配布する場合は、参照画像やキャラクターに必要な権利を確認してください。
 
 ## ライセンス
-[MIT License](LICENSE)。スキル・コードのライセンスと、利用者が提供するキャラクターや生成物の権利は別です。
+[MIT License](LICENSE)。スキル・コードのライセンスと、利用者が提供するキャラクターや生成物の権利は別です。README掲載の校正者ちゃんの作例画像はMITライセンスの対象外です。

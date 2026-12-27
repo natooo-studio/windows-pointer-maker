@@ -2,6 +2,8 @@
 
 [日本語](README.md) · [Pointer playground](https://natooo-studio.github.io/windows-pointer-maker/) · [Download the skill (ZIP)](https://github.com/natooo-studio/windows-pointer-maker/raw/refs/heads/main/windows-pointer-maker.zip)
 
+![Windows Pointer Maker: 12 example custom mouse pointers featuring Kouseisha-chan](docs/pointer-maker-readme.webp)
+
 A reusable ChatGPT/Codex skill that creates native Windows mouse pointers (cursors) from one reference character image. No separate resident desktop app is required to use the resulting files. Applying these files through system settings is supported only on Windows, not macOS.
 
 - Choose any subset of 12 commonly useful Windows cursor roles.
@@ -35,7 +37,7 @@ See the [conversion reference](windows-pointer-maker/references/convert.md) for 
 ## Apply in Windows
 Extract the ZIP to a permanent folder. If available on Windows 11, open Settings → Accessibility → Mouse pointer and touch → Customize pointer images → Browse for the corresponding role. Use Reset to restore the standard cursor. Alternatively, open Settings → Bluetooth & devices → Mouse → Additional mouse settings → Pointers → select a role → Browse → Apply or OK. Keep the files in place. Multi-resolution ANI files may play correctly in the playground yet fail to load in Windows, as observed in a real Windows test; separate-size ANI variants loaded successfully. For multi-resolution animated cursors, choose exactly one size variant per animated cursor role under Windows設定用_ANI for Windows (for example, Windows設定用_ANI/64/ビジーです.ani for a 64px busy cursor; no need to assign all seven). Static CUR files contain multiple sizes in a single file; use that one file. Use the combined ANI files under 一括読み込み用 for the playground. New files still require Windows testing. The playground also contains these instructions.
 
-The HTML preview is a simulation using the same pixel frames and hotspots, not evidence of file compatibility on Windows. The sample graphics are original programmatically generated shapes. No private reference images or Windows settings are included.
+The HTML preview is a simulation using the same pixel frames and hotspots, not evidence of file compatibility on Windows. The sample graphics are original programmatically generated shapes. The README includes only one approved flattened example image. No private or original reference illustrations, Windows settings, or credentials are included.
 
 ## License
-[MIT License](LICENSE). Rights in reference characters and generated artwork are separate from the software license.
+[MIT License](LICENSE). Rights in reference characters and generated artwork are separate from the software license. The Kouseisha-chan example image shown in the README is not covered by the MIT license.
