@@ -1,0 +1,14 @@
+interface:
+  display_name: Windows Pointer Maker
+  short_description: Create and validate Windows pointer files (CUR and ANI)
+  default_prompt: Use $windows-pointer-maker to make Windows pointers from my character
+    image.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
